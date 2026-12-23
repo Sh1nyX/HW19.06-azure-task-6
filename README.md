@@ -28,3 +28,7 @@
 
 Під час імпорту виникло попередження про можливу несумісність цільової платформи SQL Server 2022 із SQL Server 2019. Попри це, імпорт завершився успішно.
 
+<img width="1101" height="572" alt="изображение" src="https://github.com/user-attachments/assets/aa4b3a7e-2a2e-4806-b006-dcc9865bffe7" />
+
+<img width="1034" height="910" alt="изображение" src="https://github.com/user-attachments/assets/e0afb920-0996-4cbb-9db0-9cc59d985869" />
+
